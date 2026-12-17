@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf6f0"><meta name="description" content="Демонстрационный каталог Molly Chocoberis Astana — клубника в шоколаде и подарочные наборы.">
+<title>Molly Chocoberis — Астана</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<header class="header"><div class="wrap nav">
+<a class="logo" href="#home" aria-label="Molly — главная">molly<span>.</span><small>CHOCOBERIS ASTANA</small></a>
+<button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="navlinks">☰</button>
+<nav id="navlinks" aria-label="Навигация"><a href="#catalog">Каталог</a><a href="#about">О наборах</a><a href="#contact">Контакты</a></nav>
+<a class="btn outline top-order" href="#contact">Заказать</a>
+</div></header>
+<main id="home">
+<section class="hero wrap">
+<div class="hero-content"><p class="eyebrow">Клубника в шоколаде · Астана</p><h1>Больше, чем просто сладости<span>.</span></h1><p class="lead">Нежные ягоды, шоколад и красивые подарочные наборы для самых особенных моментов.</p><a class="btn" href="#catalog">Смотреть каталог</a></div>
+<div class="hero-visual"><img src="img/classic.webp" alt="Розовая коробка с ассорти клубники в шоколаде"><div class="photo-caption">Molly Chocoberis</div></div>
+</section>
+<section class="ribbon"><div class="wrap ribbon-inner"><span>Клубника в шоколаде</span><span>Подарочные наборы</span><span>Именное оформление</span></div></section>
+<section class="wrap catalog" id="catalog">
+<div class="section-head"><div><p class="eyebrow">Каталог</p><h2>Выберите свой подарок</h2></div><p>Вдохновитесь оформлением наборов.<br>Наличие и стоимость уточняйте при заказе.</p></div>
+<div class="filters" aria-label="Категории"><button aria-pressed="true" data-filter="all">Все наборы</button><button aria-pressed="false" data-filter="berry">Клубника</button><button aria-pressed="false" data-filter="gift">Подарочные</button><button aria-pressed="false" data-filter="personal">Именные</button></div>
+<div class="grid" id="products">
+<article class="product" data-category="berry"><button class="image-button" data-product="0" aria-label="Подробнее: клубника в шоколаде"><img src="img/box.webp" alt="Набор клубники в белом и молочном шоколаде" loading="lazy"></button><div class="product-body"><h3>Клубника в шоколаде</h3><p>Ягодный набор с различными видами шоколада.</p><button class="detail" data-product="0">Подробнее</button></div></article>
+<article class="product" data-category="personal"><button class="image-button" data-product="1" aria-label="Подробнее: именной набор"><img src="img/personal.webp" alt="Клубника в шоколаде с именной надписью" loading="lazy"></button><div class="product-body"><h3>Именной набор</h3><p>Индивидуальное оформление с шоколадной надписью.</p><button class="detail" data-product="1">Подробнее</button></div></article>
+<article class="product" data-category="berry gift"><button class="image-button" data-product="2" aria-label="Подробнее: ассорти"><img src="img/assorti.webp" alt="Розовая коробка с ягодами и шоколадными десертами" loading="lazy"></button><div class="product-body"><h3>Шоколадное ассорти</h3><p>Разнообразные сладости в одной коробке.</p><button class="detail" data-product="2">Подробнее</button></div></article>
+<article class="product" data-category="gift"><button class="image-button" data-product="3" aria-label="Подробнее: подарочный набор"><img src="img/gift.webp" alt="Подарочная коробка, перевязанная лентой" loading="lazy"></button><div class="product-body"><h3>Подарочный набор</h3><p>Элегантная упаковка для особенного повода.</p><button class="detail" data-product="3">Подробнее</button></div></article>
+</div></section>
+<section class="about" id="about"><div class="wrap about-inner"><img src="img/berry.webp" alt="Клубника в разрезе в шоколадной оболочке" loading="lazy"><div><p class="eyebrow">Маленькие радости</p><h2>Подарок, который говорит сам за себя</h2><p>Для дня рождения, благодарности или просто приятного сюрприза. Выберите оформление, которое подходит вашему поводу, и уточните детали набора у Molly.</p><a href="#catalog" class="textlink">Найти свой набор</a></div></div></section>
+<section class="wrap contact" id="contact"><p class="eyebrow">Астана</p><h2>Подарите сладкие эмоции</h2><p>Уточните актуальный ассортимент, стоимость и условия получения заказа напрямую у Molly.</p><a class="btn" href="https://www.instagram.com/molly.chocoberis.astana/" target="_blank" rel="noopener noreferrer">Открыть Instagram</a><div class="handle">@molly.chocoberis.astana</div></section>
+</main>
+<footer><div class="wrap footer-inner"><a class="logo" href="#home">molly<span>.</span></a><small>Демонстрационный макет · Неофициальный сайт</small><a href="#catalog">Каталог</a></div></footer>
+<dialog id="detail-dialog"><button class="close" aria-label="Закрыть">×</button><img id="detail-img" alt=""><div class="modal-body"><h2 id="detail-title"></h2><p id="detail-text"></p><p class="muted">Стоимость, состав и наличие уточняются у продавца.</p><a class="btn" href="https://www.instagram.com/molly.chocoberis.astana/" target="_blank" rel="noopener noreferrer">Уточнить в Instagram</a></div></dialog>
+</body></html>
